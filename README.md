@@ -10,7 +10,7 @@
 ---
 
 ### 🌟 About Me  
-- 🎓 Pursuing **B.E. in Computer Science and Engineering (2027)** at *Channabasaveshwara Institute of Technology, Tumkur*  
+- 🎓 Pursuing **B.E. in Computer Science and Engineering (2027)** at *CIT*  
 - 💻 Passionate about **Full Stack Web Development & Cybersecurity**  
 - 🔍 Exploring **Threat Detection, Ethical Hacking, and Secure Application Design**  
 - 🌱 Currently learning **ASP.NET, React, and DevSecOps Concepts**  

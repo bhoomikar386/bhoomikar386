@@ -1,10 +1,10 @@
 <!-- 🌟 Bhoomika R | CSE Student | Web Developer & Cybersecurity Enthusiast -->
 
 <h1 align="center">👋 Hi, I'm Bhoomika R</h1>
-<h3 align="center">💻 CSE Student | Web Developer | Cybersecurity Enthusiast 🛡️</h3>
+<h3 align="center">💻 CSE Student | Web Developer | Research paper enthusiast 🛡️</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00C3FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student+(2027);Passionate+Web+Developer;Cybersecurity+Explorer;Building+Secure+Digital+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00C3FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student+(2027);Passionate+Web+Developer;Research+paper+enthusiast;Building+Secure+Digital+Solutions" alt="Typing SVG" />
 </p>
 
 ---
@@ -12,7 +12,7 @@
 ### 🌟 About Me  
 - 🎓 Pursuing **B.E. in Computer Science and Engineering (2027)** at *CIT*  
 - 💻 Passionate about **Full Stack Web Development & Cybersecurity**  
-- 🔍 Exploring **Threat Detection, Ethical Hacking, and Secure Application Design**  
+- 🔍 Research paper enthusiast  
 - 🌱 Currently learning **ASP.NET, React, and DevSecOps Concepts**  
 - ⚡ Motto: *"Secure Code, Safer Future."*  
 
@@ -48,23 +48,13 @@
 ---
 
 ### 🚀 Featured Interests  
+- 📄 **Research paper enthusiast**
 - 🧑‍💻 **Web Security & Vulnerability Assessment**  
 - 🕵️‍♀️ **Ethical Hacking & Forensics**  
 - 🔗 **Blockchain for Cyber Defense**  
 - 🤖 **AI-based Threat Detection**  
 
----
 
-### 📊 GitHub Stats  
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=bhoomikar&show_icons=true&theme=tokyonight" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=bhoomikar&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhoomikar&layout=compact&theme=tokyonight" />
-</p>
 
 ---
 
